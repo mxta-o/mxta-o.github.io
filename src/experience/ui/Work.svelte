@@ -10,8 +10,8 @@
   // Position controls: tweak these constants to move the header and body cards.
   
   const EXPERIENCE_HEADER_STYLE = 'right: clamp(5rem, 12vw, 8rem); top: clamp(6rem, 10vh, 8rem);';
-  const EXPERIENCE_LEFT_STYLE = 'left: clamp(1rem, 2.8vw, 2rem); top: clamp(8rem, 12vh, 10rem);';
-  const EXPERIENCE_RIGHT_STYLE = 'right: clamp(3rem, 10vw, 8rem); top: clamp(56vh, 60vh, 66vh);';
+  const EXPERIENCE_LEFT_STYLE = 'left: clamp(1rem, 2.8vw, 2rem); top: clamp(3.5rem, 9vh, 10rem);';
+  const EXPERIENCE_RIGHT_STYLE = 'left: clamp(8rem, 2.8vw, 2rem); bottom: clamp(1.5rem, 5vh, 4rem);';
   const EXPERIENCE_THIRD_STYLE = 'right: clamp(1rem, 4vw, 2.4rem); top: clamp(30vh, 24vh, 28vh);';
 </script>
 
@@ -40,14 +40,17 @@
     '• exploring other domains of software engineering',
     'More work coming soon.. (hopefully T_T)'
   ]}
-  thirdTitle="SWE @ ForegoneAI"
-  thirdLines={['Sep 2026 to Present',
-    'Onboarding software engineer!! ヽ(°〇°)ﾉ'
+  thirdTitle="Founding Software Engineer @ ForegoneAI"
+  thirdLines={[
+    'Pre-seed AI startup · Sep 2026 to Now',
+    '• Building from 0 → 1 as one of the first engineers across the entire stack',
+    '• Owned the design and built the platform revolving around the LLM, HANA in Next.js and TypeScript',
+    '• Shipped backend features with FastAPI and Supabase PostgreSQL, including auth and organization-level data isolation.',
   ]}
   thirdStyle={EXPERIENCE_THIRD_STYLE}
   thirdWidth="clamp(18rem, 28vw, 26rem)"
   leftStyle={EXPERIENCE_LEFT_STYLE}
   rightStyle={EXPERIENCE_RIGHT_STYLE}
   leftWidth="clamp(22rem, 34vw, 36rem)"
-  rightWidth="clamp(22rem, 28vw, 26rem)"
+  rightWidth="clamp(22rem, 34vw, 36rem)"
 />
