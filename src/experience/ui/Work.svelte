@@ -35,10 +35,9 @@
   rightTitle="Trajectory"
   rightLines={[
     'Current focus:',
-    '• skill refinery in backend and cloud dev',
-    '• challenging projects',
-    '• exploring other domains of software engineering',
-    'More work coming soon.. (hopefully T_T)'
+    '• learning C++',
+    '• challenging projects (graphics rendering or a chess engine)',
+    '• exploring other domains of programming'
   ]}
   thirdTitle="Founding Software Engineer @ ForegoneAI"
   thirdLines={[
