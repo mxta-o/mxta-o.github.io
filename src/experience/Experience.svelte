@@ -748,7 +748,7 @@
             showSettings = false;
           }}
         >
-          last updated: 10/04/26
+          last updated: 12/12/26
         </button>
         <button
           class="corner-trigger"
@@ -776,10 +776,9 @@
             <button type="button" class="close-btn" on:click={() => (showUpdates = false)}>x</button>
           </div>
           <div class="update-notes">
-            <p>mobile support!</p>
-            <p>added this update section ur reading rn lol</p>
-            <p>updated favicon and image embeds</p>
-            <p>added a new card in experience section</p>
+            <p>updated resume</p>
+            <p>added new project w/ live link</p>
+            <p>updated work exp</p>
           </div>
         </section>
       {/if}
