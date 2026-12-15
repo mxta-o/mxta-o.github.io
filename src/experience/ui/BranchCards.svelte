@@ -564,7 +564,7 @@
   {#if hasThirdCard}
     <article
       bind:this={thirdCard}
-      class="info-card"
+      class="info-card third-card"
       style={thirdStyle}
       style:width={thirdWidth}
       style:transform={`translate3d(0, ${cardLift + thirdIdleFloat}px, 0)`}
@@ -869,6 +869,11 @@
       max-width: 35rem;
       min-height: 0 !important;
       flex: 0 0 auto;
+    }
+
+    /* Newest card first when the cards stack. */
+    .third-card {
+      order: -1;
     }
 
     .header-card {
