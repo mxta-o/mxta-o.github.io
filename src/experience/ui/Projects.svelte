@@ -50,14 +50,14 @@
     '✓ Animated transitions and sound effects guide you between sections.'
   ]}
   leftTags={['Three.js', 'Svelte', 'Astro', 'GSAP']}
-  rightTitle="jamSpace"
+  rightTitle="exposr"
   rightLines={[
-    '✓ An all-in-one productivity app — planner, to-do list, and focus timer in one place.',
-    '✓ Drag-and-drop weekly calendar with built-in Pomodoro tracking and voice alerts.'
+    '✓ A private photo-sharing app where new pictures unlock once a week.',
+    '✓ Automatic film-style effects, plus secure, protected uploads.'
   ]}
-  rightTags={['Flask', 'JavaScript', 'JSON storage']}
+  rightTags={['Python', 'JWT Auth', 'REST API']}
   leftHref="https://github.com/mxta-o/mxta-o.github.io"
-  rightHref="https://github.com/mxta-o/jamSpace"
+  rightHref="https://github.com/mxta-o/exposr"
   leftStyle={PROJECTS_LEFT_STYLE}
   rightStyle={PROJECTS_RIGHT_STYLE}
   leftWidth="clamp(18rem, 30vw, 30rem)"
@@ -71,19 +71,19 @@
   {materialized}
   showAnchor={false}
   compact
-  leftTitle="exposr"
+  leftTitle="isseis commissions"
   leftLines={[
-    '✓ A private photo-sharing app where new pictures unlock once a week.',
-    '✓ Automatic film-style effects, plus secure, protected uploads.'
+    '✓ A live commission store for a digital artist, with a Nier Automata-inspired ordering flow.',
+    '✓ Email-verified orders, an admin console, and secure signed download links for finished art.'
   ]}
-  leftTags={['Python', 'JWT Auth', 'REST API']}
+  leftTags={['React', 'TypeScript', 'Express', 'Supabase']}
   rightTitle="Legends of Sword and Wand"
   rightLines={[
     '✓ A fantasy game platform built from several connected backend services.',
     '✓ Automatically tested and containerized for reliable deployment.'
   ]}
   rightTags={['Spring Boot', 'Docker', 'CI/CD']}
-  leftHref="https://github.com/mxta-o/exposr"
+  leftHref="https://github.com/mxta-o/isseis-commissions"
   rightHref="https://github.com/mxta-o/lsw-online"
   leftStyle={PROJECTS_LEFT_STYLE_2}
   rightStyle={PROJECTS_RIGHT_STYLE_2}
