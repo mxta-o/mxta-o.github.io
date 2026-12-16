@@ -84,6 +84,7 @@
   ]}
   rightTags={['Spring Boot', 'Docker', 'CI/CD']}
   leftHref="https://github.com/mxta-o/isseis-commissions"
+  leftLiveHref="https://isseiscommissions.com"
   rightHref="https://github.com/mxta-o/lsw-online"
   leftStyle={PROJECTS_LEFT_STYLE_2}
   rightStyle={PROJECTS_RIGHT_STYLE_2}
