@@ -29,8 +29,8 @@
   
   const EXPERIENCE_HEADER_STYLE = 'right: clamp(5rem, 12vw, 8rem); top: clamp(6rem, 10vh, 8rem);';
   const EXPERIENCE_LEFT_STYLE = 'left: clamp(1rem, 2.8vw, 2rem); top: clamp(3.5rem, 9vh, 10rem);';
-  const EXPERIENCE_RIGHT_STYLE = 'left: clamp(8rem, 2.8vw, 2rem); bottom: clamp(1.5rem, 5vh, 4rem);';
-  const EXPERIENCE_THIRD_STYLE = 'right: clamp(1rem, 4vw, 2.4rem); top: clamp(30vh, 24vh, 28vh);';
+  const EXPERIENCE_RIGHT_STYLE = 'left: 8rem; bottom: clamp(1.5rem, 5vh, 4rem);';
+  const EXPERIENCE_THIRD_STYLE = 'right: clamp(1rem, 4vw, 2.4rem); top: 30vh;';
 </script>
 
 <BranchCards
