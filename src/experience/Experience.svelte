@@ -748,7 +748,7 @@
             showSettings = false;
           }}
         >
-          last updated: 12/12/26
+          last updated: 12/18/26
         </button>
         <button
           class="corner-trigger"
